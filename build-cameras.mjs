@@ -25,7 +25,7 @@ const PLACE = {
   A75: ['Kim Mã', 21.0313, 105.8161], A79: ['Âu Cơ', 21.0762, 105.8222], A101: 'Khâm Thiên - Tôn Đức Thắng', A107: ['Giải Phóng', 20.9804, 105.8417],
   A126: 'Hoàng Cầu - Vành đai 1', A133: 'Chùa Bộc - Ngõ 12 Phố Chùa Bộc', A141: 'Cổ Linh - Đàm Quang Trung', A142: 'Đàm Quang Trung - Đạc Tư Đình', A144: ['Cổ Linh', 21.01816, 105.91616], A145: ['Đàm Quang Trung', 21.02992, 105.89905],
   A149: 'An Dương Vương - Cầu Nhật Tân', B192: 'An Dương Vương - Cầu Nhật Tân', A153: 'Cầu Giấy - Đường Láng', A157: 'Tây Sơn - Trường Chinh', A182: ['Phạm Hùng', 21.00678, 105.79066],
-  B52: ['Nguyễn Đức Thuận', 21.01342, 105.94887], B54: 'Nguyễn Đức Thuận - Trâu Quỳ', B1: ['Trần Đại Nghĩa', 21.00619, 105.84731], B58: ['Nguyễn Văn Linh', 21.02889, 105.91833], B70: ['Lê Trọng Tấn', 20.96768, 105.75546],
+  B52: ['Nguyễn Đức Thuận', 21.01342, 105.94887], B1: ['Trần Đại Nghĩa', 21.00619, 105.84731], B58: ['Nguyễn Văn Linh', 21.02889, 105.91833], B70: ['Lê Trọng Tấn', 20.96768, 105.75546],
   B131: 'Giải Phóng - Đỗ Mười', B133: ['Cầu Lủ', 20.98021, 105.81916], B135: ['Cầu Bắc Linh Đàm', 20.96625, 105.82246], B200: ['Cầu Tó', 20.95624, 105.8096],
   B211: ['Cầu Khương Đình', 20.99284, 105.81409], B221: ['Đường Láng', 21.02673, 105.79827], B241: ['Minh Khai', 20.99729, 105.86715],
   B243: ['Tôn Thất Tùng', 21.00286, 105.82986], B248: dl(21.0082, 105.7564), B256: dl(20.98792, 105.53638), B262: dl(21.00551, 105.68593),
@@ -38,6 +38,20 @@ const PLACE = {
   B136: 'Nguyễn Văn Linh - Phố Sài Đồng', B137: 'Nguyễn Văn Linh - Thạch Bàn', B78: ['Tô Hiệu', 20.9629, 105.77336],
   // Trạm soát vé: giữa hai điểm dừng Km10+010 và Km10+230. Km 11+005: chỗ biển 90 xuống 60 trên bản đồ
   B274: ['Võ Văn Kiệt', 21.20245, 105.77971], B275: ['Võ Văn Kiệt', 21.20493, 105.77985], B270: ['Võ Nguyên Giáp', 21.20759, 105.82204, ['Đường Võ Nguyên Giáp']],
+  // Hà Đông, An Khánh: đường đã đổi tên. Lê Trọng Tấn cũ = Lê Trọng Tấn + Dương Nội + Hoàng Tùng; Tố Hữu kéo dài = Nguyễn Thanh Bình.
+  B76: ['Dương Nội', 20.96866, 105.75318, ['Đường Dương Nội', 'Phố Nguyễn Thanh Bình', 'Đường Lê Trọng Tấn', 'Phố Nguyễn Trác', 'Vòng xuyến La Khê']], B69: ['Dương Nội', 20.99332, 105.7357], B107: ['Hoàng Tùng', 21.00553, 105.73209],
+  B82: ['Dương Nội', 20.98672, 105.7388], // cổng số 3 Geleximco = nút Đường 70 mới; đo km3+970 từ Quang Trung lệch 70 m
+  B77: ['Dương Nội', 20.97832, 105.74633], // làng La Cả = La Nội + Ỷ La, nút có đèn tín hiệu
+  // Trục phía Nam: đo từ nút Văn Khê, cả ba rơi vào nút giao (lệch dưới 35 m)
+  B86: ['trục phía Nam', 20.93929, 105.78387], B87: ['trục phía Nam', 20.93571, 105.78348], B88: ['trục phía Nam', 20.92849, 105.78362],
+  // Tên cũ hoặc tên dân gian: Biến Thế = QL3 × Cao Lỗ × 23B; đường 6 cây = Bắc Thăng Long - Vực Dê (Đường 6); ngõ 15 Ngọc Hồi = Bùi Huy Đáp;
+  // Sủi = Ỷ Lan × QL17; đường 100 = Mê Linh; Ngạch = ngã tư Gạch; đường 70 = Tây Mỗ; liên tỉnh Hưng Yên = Giáp Hải; Đông Dư - Trâu Quỳ = Lý Thánh Tông
+  A81: ['Âu Cơ', 21.06295, 105.83222], // giữa số nhà 120 và 128
+  B32: ['Cao Lỗ', 21.14147, 105.84485], B35: ['Trường Sa', 21.12259, 105.83695], B234: ['Trường Sa', 21.12259, 105.83695], B38: ['QL3', 21.12213, 105.84483],
+  B37: ['Bắc Thăng Long - Hải Bối', 21.11825, 105.80174], B40: ['Võ Văn Kiệt', 21.12535, 105.78122], B54: ['Nguyễn Đức Thuận', 21.02093, 105.93812], B55: ['Lý Thánh Tông', 20.99122, 105.92196],
+  B56: ['Đa Tốn', 20.98401, 105.92511], B57: ['Ỷ Lan', 21.01948, 105.96514], B141: ['Nguyễn Văn Linh', 21.03673, 105.89978], B156: ['Mê Linh', 21.16825, 105.74136], B159: ['Mê Linh', 21.16895, 105.7625],
+  B179: ['Tây Mỗ', 21.00621, 105.74887], B182: ['QL32', 21.10692, 105.53822], B193: ['ĐT.419', 21.02934, 105.59755], B194: ['ĐT.419', 21.04671, 105.58472],
+  B202: ['Đường Ngọc Hồi', 20.96095, 105.84225], B206: ['Trần Thủ Độ', 20.9614, 105.84582], B222: ['Văn Khê', 20.95316, 105.78185], B245: ['Nghiêm Xuân Yêm', 20.97233, 105.82056],
   A60: ['Hoàng Diệu', 21.0361, 105.8398], A128: ['Nguyễn Lương Bằng', 21.01556, 105.82679], A169: ['Xuân Thủy', 21.03648, 105.78523], A192: ['Phạm Văn Đồng', 21.06664, 105.7878],
   B28: ['QL6', 20.92366, 105.70171], B29: ['QL6', 20.92403, 105.70516], B33: ['QL3', 21.1768, 105.84702], B79: ['Nguyễn Văn Lộc', 20.98398, 105.78544], B105: ['QL32', 21.06989, 105.70774],
   B106: ['ĐT.422', 21.04723, 105.70403], B128: ['Đinh Tiên Hoàng', 21.03188, 105.85196], B143: 'Ngô Gia Tự - Vũ Đức Thận', B153: ['Nguyễn Văn Cừ', 21.03968, 105.86587],
@@ -53,6 +67,37 @@ const RING = 'Đường cao tốc Vành đai 3 TP. Hà Nội', ZONES = [
   [['B273', 'B276'], 'trên cầu Thăng Long', 21.08361, 105.78779, 355, ['Cầu Thăng Long', RING]],
   [['B273', 'B276'], 'trên cầu Thăng Long', 21.11285, 105.78554, 175, ['Cầu Thăng Long', 'Đường Võ Văn Kiệt']],
   [['B269', 'B271', 'B272'], 'đoạn 60 km/h gần sân bay Nội Bài', 21.21492, 105.79515, 105, ['Đường Võ Nguyên Giáp']],
+  [['B73'], 'trên Tố Hữu, khu Mộ Lao', 20.98887, 105.78083, 236, ['Phố Tố Hữu']],
+  [['B73'], 'trên Tố Hữu, khu Mộ Lao', 20.98693, 105.77805, 56, ['Phố Tố Hữu']],
+  [['B75'], 'Tố Hữu cũ (Nguyễn Thanh Bình), khu Dương Nội', 20.98023, 105.76697, 236, ['Phố Nguyễn Thanh Bình']],
+  [['B75'], 'Tố Hữu cũ (Nguyễn Thanh Bình), khu Dương Nội', 20.97589, 105.76145, 56, ['Phố Nguyễn Thanh Bình']],
+  // Đại học Phenikaa nằm trên Nguyễn Trác, đoạn nối tiếp Nguyễn Thanh Bình (trường phổ thông Phenikaa ở Xuân Phương)
+  [['B81'], 'trên Nguyễn Trác, trước Đại học Phenikaa', 20.96285, 105.74825, 236, ['Phố Nguyễn Trác']],
+  [['B81'], 'trên Nguyễn Trác, trước Đại học Phenikaa', 20.96098, 105.74483, 56, ['Phố Nguyễn Trác']],
+  [['B12'], 'trên Văn Tiến Dũng, gần UBND quận Bắc Từ Liêm cũ', 21.04847, 105.74898, 15, ['Đường Văn Tiến Dũng']],
+  [['B12'], 'trên Văn Tiến Dũng, gần UBND quận Bắc Từ Liêm cũ', 21.04948, 105.74902, 195, ['Đường Văn Tiến Dũng']],
+  [['B67'], 'trên đường Yên Nghĩa, gần Quang Trung', 20.94424, 105.73834, 20, ['Đường Yên Nghĩa']],
+  [['B67'], 'trên đường Yên Nghĩa, gần Quang Trung', 20.94883, 105.73934, 180, ['Đường Yên Nghĩa']],
+  [['B83'], 'trên QL21B (Ba La - Xốm), khu The Verta', 20.95028, 105.7571, 180, ['Phố Ba La', 'Phố Xốm']],
+  [['B83'], 'trên QL21B (Ba La - Xốm), khu The Verta', 20.94418, 105.75677, 0, ['Phố Ba La', 'Phố Xốm']],
+  [['B146'], 'trên Hoàng Như Tiếp, gần phố Hoàng Minh Đạo', 21.04112, 105.87708, 140, ['Phố Hoàng Như Tiếp']],
+  [['B146'], 'trên Hoàng Như Tiếp, gần phố Hoàng Minh Đạo', 21.03901, 105.87933, 320, ['Phố Hoàng Như Tiếp']],
+  [['B161'], 'trên đường 23B, khu hành chính Mê Linh', 21.18392, 105.72459, 315, ['Đường 23B']],
+  [['B161'], 'trên đường 23B, khu hành chính Mê Linh', 21.1868, 105.72135, 135, ['Đường 23B']],
+  [['B181'], 'trên QL32, xã Tam Hiệp', 21.085, 105.6236, 90, ['Quốc lộ 32']],
+  [['B181'], 'trên QL32, xã Tam Hiệp', 21.08549, 105.62764, 270, ['Quốc lộ 32']],
+  [['B239'], 'trên Nguyễn Chánh, khu Nam Trung Yên', 21.01915, 105.78655, 140, ['Phố Nguyễn Chánh']],
+  [['B239'], 'trên Nguyễn Chánh, khu Nam Trung Yên', 21.01806, 105.78743, 320, ['Phố Nguyễn Chánh']],
+  // Danh sách chỉ ghi tên phố (nút đi bộ, số ngõ): báo từ đầu phố
+  [['A59'], 'trên phố Quán Thánh (nút đi bộ)', 21.04279, 105.83875, 90, ['Phố Quán Thánh']],
+  [['A59'], 'trên phố Quán Thánh (nút đi bộ)', 21.04096, 105.84487, 270, ['Phố Quán Thánh']],
+  [['B121'], 'trên phố Đinh Tiên Hoàng (nút đi bộ)', 21.02771, 105.85363, 0, ['Phố Đinh Tiên Hoàng']],
+  [['B122'], 'trên phố Hàng Trống (nút đi bộ)', 21.03034, 105.84982, 150, ['Phố Hàng Trống']],
+  [['B122'], 'trên phố Hàng Trống (nút đi bộ)', 21.02899, 105.85069, 330, ['Phố Hàng Trống']],
+  [['B49'], 'trên Tôn Thất Tùng, ngõ 10', 21.00106, 105.82917, 20, ['Phố Tôn Thất Tùng']],
+  [['B49'], 'trên Tôn Thất Tùng, ngõ 10', 21.00412, 105.83033, 200, ['Phố Tôn Thất Tùng']],
+  [['B80'], 'trên Văn Khê, khu đô thị Phú Lương', 20.9536, 105.776, 275, ['Phố Văn Khê']],
+  [['B80'], 'trên Văn Khê, khu đô thị Phú Lương', 20.95445, 105.7725, 125, ['Phố Văn Khê']],
 ];
 // Phố trùng tên trong Hà Nội: chọn nút gần Hà Đông thay vì gần trung tâm
 const HA_DONG = new Set(['A175', 'A176', 'A177', 'B59', 'B60', 'B61', 'B62', 'B63', 'B64', 'B65', 'B66']);
