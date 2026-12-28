@@ -51,6 +51,8 @@ const KX = 111320 * Math.cos((S + N) / 2 * Math.PI / 180), KY = 111320;
  *  Cầu Nhật Tân: thí điểm 27/9/2026 - 27/3/2027, ô tô 80 cả ba làn, làn xe máy 40. Hết thí điểm thì xem lại.
  *  https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-toc-do-tren-cau-nhat-tan-tu-ngay-279-post990859.html */
 const NEWS = [['Cầu Nhật Tân', { s: 80, sc: 80, sm: 40 }]];
+/** Làn không có tên trên bản đồ, nằm song song và cùng đường với làn ngược chiều đã có tên. */
+const NAMES = { 777614207: 'Đường 70 mới' }; // chiều Aeon Mall Hà Đông ra Lê Trọng Tấn
 const ways = [];
 for (const { id, tags: t, geometry } of [...found.values()].sort((a, b) => a.id - b.id)) {
   const p = [];
@@ -60,7 +62,7 @@ for (const { id, tags: t, geometry } of [...found.values()].sort((a, b) => a.id 
   }
   if (p.length < 2) continue;
   const w = { i: id, h: KINDS.includes(t.highway) ? t.highway : t.highway.replace('_link', ''), p, ref: t.ref };
-  if (t.name) w.n = t.name;
+  if (t.name || NAMES[id]) w.n = t.name || NAMES[id];
   if (t.oneway === '-1') w.o = -1; else if (t.oneway === 'yes' || t.oneway === '1' || t.junction === 'roundabout' || t.highway === 'motorway') w.o = 1;
   if (parseInt(t.lanes) > 0) w.l = Math.min(99, parseInt(t.lanes));
   for (const [key, tag] of [['s', 'maxspeed'], ['sf', 'maxspeed:forward'], ['sb', 'maxspeed:backward'], ['sc', 'maxspeed:motorcar'], ['sm', 'maxspeed:motorcycle']]) {
