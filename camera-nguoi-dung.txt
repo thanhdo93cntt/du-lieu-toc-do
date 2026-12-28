@@ -1,0 +1,10 @@
+# Camera người dùng thấy ngoài đường và khoanh trên ảnh vệ tinh (28/12/2026). Tọa độ là giữa nút giao, lấy từ OpenStreetMap.
+C1 Dương Nội - cổng giữa Geleximco @20.98379,105.74069
+C2 Đường 70 mới - Tiến Thành @20.98835,105.74352
+C3 Đường 70 mới - Phan Kế Toại @20.98958,105.74639
+C4 Đường 70 mới - cạnh bãi xe Aeon Mall Hà Đông @20.99040,105.74888
+# Nút giao Mễ Trì: hai ngã tư hai bên cao tốc, cách nhau khoảng 130 m. Đường gom chỉ báo ngã tư nằm bên mình.
+C5 Nút giao Mễ Trì (phía bắc) @21.00494,105.77340 [Đường Lê Quang Đạo|Lê Quang Đạo]
+C6 Nút giao Mễ Trì (phía bắc) @21.00494,105.77340 h285 [Đại lộ Thăng Long]
+C7 Nút giao Mễ Trì (phía nam) @21.00372,105.77318 [Phố Bạch Thành Phong|Lê Quang Đạo]
+C8 Nút giao Mễ Trì (phía nam) @21.00372,105.77318 h105 [Đại lộ Thăng Long]
