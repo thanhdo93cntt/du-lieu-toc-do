@@ -1,0 +1,474 @@
+# Vị trí camera AI do Công an TP Hà Nội công bố 1/4/2026, chép từ ảnh đăng trên Tiền Phong ngày 2/4/2026:
+# https://tienphong.vn/cong-bo-vi-tri-1837-camera-ai-tai-ha-noi-va-cac-diem-du-kien-lap-them-post1832350.tpo
+# A = đã lắp (195 vị trí, 1.837 camera); B = dự kiến đưa vào dùng tháng 7/2026 (276 vị trí, 2.460 camera), chưa xác nhận đã chạy.
+A1 Hàng Khay - Bà Triệu
+A2 Tràng Thi - Quang Trung
+A3 Tràng Thi - Phủ Doãn
+A4 Tràng Thi - Quán Sứ
+A5 Hai Bà Trưng - Phan Bội Châu
+A6 Hai Bà Trưng - Quán Sứ
+A7 Hai Bà Trưng - Quang Trung
+A8 Hai Bà Trưng - Bà Triệu
+A9 Hai Bà Trưng - Hàng Bài
+A10 Hai Bà Trưng - Ngô Quyền
+A11 Hai Bà Trưng - Phan Chu Trinh
+A12 Hai Bà Trưng - Đặng Thái Thân
+A13 Quán Sứ - Thợ Nhuộm
+A14 Lý Thường Kiệt - Phan Bội Châu
+A15 Lý Thường Kiệt - Quán Sứ
+A16 Lý Thường Kiệt - Dã Tượng
+A17 Lý Thường Kiệt - Quang Trung
+A18 Quang Trung - Thợ Nhuộm
+A19 Trần Hưng Đạo - Quang Trung
+A20 Nguyễn Du - Quang Trung
+A21 Lý Thường Kiệt - Bà Triệu
+A22 Trần Hưng Đạo - Bà Triệu
+A23 Bà Triệu - Nguyễn Du
+A24 Bà Triệu - Trần Nhân Tông
+A25 Bà Triệu - Tuệ Tĩnh
+A26 Bà Triệu - Tô Hiến Thành
+A27 Bà Triệu - Đoàn Trần Nghiệp
+A28 Bà Triệu - Lê Đại Hành
+A29 Phố Huế - Tô Hiến Thành
+A30 Phố Huế - Tuệ Tĩnh
+A31 Phố Huế - Trần Xuân Soạn
+A32 Phố Huế - Nguyễn Du
+A33 Hàng Bài - Hàm Long
+A34 Trần Hưng Đạo - Hàng Bài
+A35 Lý Thường Kiệt - Hàng Bài
+A36 Tràng Tiền - Hàng Bài
+A37 Tràng Tiền - Ngô Quyền
+A38 Lý Thường Kiệt - Ngô Quyền
+A39 Trần Hưng Đạo - Ngô Quyền
+A40 Ngô Quyền - Hàm Long
+A41 Ngô Thì Nhậm - Lê Văn Hưu
+A42 Ngô Thì Nhậm - Trần Xuân Soạn
+A43 Ngô Thì Nhậm - Hòa Mã
+A44 Lý Thường Kiệt - Phan Chu Trinh
+A45 Trần Hưng Đạo - Phan Chu Trinh
+A46 Lò Đúc - Phan Chu Trinh
+A47 Lò Đúc - Hòa Mã
+A48 Lò Đúc - Nguyễn Công Trứ
+A49 Lò Đúc - Yecxanh
+A50 Hàng Đậu - Trần Nhật Duật
+A51 Hàng Giấy - Hàng Đậu
+A52 Phan Đình Phùng - Hàng Cót
+A53 Phan Đình Phùng - Cửa Bắc
+A54 Hoàng Diệu - Phan Đình Phùng
+A55 Quán Thánh - Thanh Niên
+A56 Quán Thánh - Nguyễn Biểu
+A57 Quán Thánh - Cửa Bắc
+A58 Quán Thánh - Hàng Bún
+A59 Nút đi bộ Quán Thánh
+A60 Hoàng Diệu - Điện Kính Thiên
+A61 Điện Biên Phủ - Hoàng Diệu
+A62 Trần Phú - Hoàng Diệu
+A63 Hùng Vương - Lê Hồng Phong
+A64 Hùng Vương - Trần Phú
+A65 Hùng Vương - Nguyễn Thái Học
+A66 Nguyễn Thái Học - Trịnh Hoài Đức
+A67 Trần Phú - Sơn Tây - Lê Trực
+A68 Chu Văn An - Trần Phú
+A69 Chu Văn An - Lê Hồng Phong
+A70 Đội Cấn - Ngọc Hà
+A71 Nguyễn Thái Học - Tôn Đức Thắng
+A72 Tôn Đức Thắng - Cát Linh
+A73 Núi Trúc - Kim Mã
+A74 Kim Mã - Ngọc Khánh - Vạn Bảo
+A75 Kim Mã - trụ sở Liên Hợp Quốc
+A76 Đào Tấn - Liễu Giai
+A77 Nguyễn Khánh Toàn - Dương Quảng Hàm
+A78 Nguyễn Văn Huyên - Nguyễn Khánh Toàn
+A79 Âu Cơ - UBND Nhật Tân
+A80 Âu Cơ - Nghi Tàm - Xuân Diệu
+A81 Âu Cơ - ngõ 124
+A82 Thanh Niên - Yên Phụ
+A83 Yên Phụ - Cửa Bắc
+A84 Yên Phụ - Hàng Than
+A85 Hàm Tử Quan - Trần Quang Khải
+A86 Trần Quang Khải - Chương Dương Độ
+A87 Tràng Tiền - Trần Quang Khải
+A88 Trần Khánh Dư - Cầu Đất - Bát Cổ
+A89 Nguyễn Khoái - Dốc Vạn Kiếp
+A90 Trần Hưng Đạo - Lê Thánh Tông
+A91 Trần Hưng Đạo - Phan Huy Chú
+A92 Lương Yên - Trần Khánh Dư
+A93 Nguyễn Khoái - Lãng Yên
+A94 Trần Khát Chân - Lò Đúc
+A95 Trần Khát Chân - Võ Thị Sáu
+A96 Bạch Mai - Đại Cồ Việt - Trần Khát Chân - Phố Huế
+A97 Đại Cồ Việt - Nguyễn Đình Chiểu
+A98 Đại Cồ Việt - Hoa Lư
+A99 Phạm Ngọc Thạch - Xã Đàn
+A100 Xã Đàn - Nam Đồng
+A101 Ô Chợ Dừa
+A102 Lê Duẩn - Lý Thường Kiệt
+A103 Lê Duẩn - Nguyễn Du
+A104 Trần Nhân Tông - Lê Duẩn
+A105 Giải Phóng - Trường Chinh
+A106 Giải Phóng - Tương Mai
+A107 Giải Phóng - bến xe phía nam
+A108 Giải Phóng - Trương Định
+A109 Liễu Giai - Đội Cấn
+A110 Phan Kế Bính - Liễu Giai
+A111 Liễu Giai - Kim Mã
+A112 Nguyễn Chí Thanh - La Thành
+A113 Nguyễn Chí Thanh - Chùa Láng
+A114 Huỳnh Thúc Kháng - Nguyễn Chí Thanh
+A115 Nguyễn Khang - Trần Duy Hưng
+A116 Trần Duy Hưng - Hoàng Đạo Thúy
+A117 Trần Duy Hưng - Hoàng Minh Giám
+A118 Giảng Võ - Cát Linh
+A119 Giảng Võ - Trần Huy Liệu
+A120 Giảng Võ - Láng Hạ - La Thành
+A121 Láng Hạ - Thái Hà
+A122 Láng Hạ - Hoàng Ngọc Phách - Thái Thịnh
+A123 Láng Hạ - Đường Láng
+A124 Lê Văn Lương - Hoàng Đạo Thúy
+A125 Lê Văn Lương - Nguyễn Tuân - Hoàng Minh Giám
+A126 Xã Đàn Mới - Hoàng Cầu
+A127 La Thành - Hoàng Cầu
+A128 Bệnh viện Đống Đa - Nguyễn Lương Bằng
+A129 Tây Sơn - Hồ Đắc Di
+A130 Tây Sơn - Thái Thịnh
+A131 Phạm Ngọc Thạch - Lương Định Của
+A132 Chùa Bộc - Tôn Thất Tùng
+A133 Chùa Bộc - HV Ngân Hàng
+A134 Thái Hà - Chùa Bộc
+A135 Thái Hà - Yên Lãng
+A136 Huỳnh Thúc Kháng - Nguyên Hồng
+A137 Trường Chinh - Tôn Thất Tùng
+A138 Đại La - Trần Đại Nghĩa
+A139 Bạch Mai - Đại La
+A140 Minh Khai - cầu Mai Động - Tam Trinh
+A141 Cổ Linh - Cầu Vĩnh Tuy
+A142 Đàm Quang Trung - Tư Đình
+A143 Thạch Bàn - Cổ Linh
+A144 Cổ Linh - THPT Thạch Bàn
+A145 Đàm Quang Trung - Sân Golf Long Biên
+A146 Nguyễn Văn Cừ - Nguyễn Sơn (BX Gia Lâm)
+A147 Nguyễn Văn Cừ - Ngọc Lâm
+A148 Trường Sa - Xuân Canh
+A149 An Dương Vương - Đường dẫn cầu Nhật Tân (nhánh 2)
+A150 Võ Chí Công - Nguyễn Hoàng Tôn
+A151 Võ Chí Công - Xuân La
+A152 Đào Tấn - Bưởi
+A153 Ngã tư Cầu Giấy
+A154 Đường Láng - Cầu 361
+A155 Nguyễn Chí Thanh - Láng
+A156 Đường Láng - Yên Lãng
+A157 Ngã tư Sở
+A158 Lạc Long Quân - Âu Cơ
+A159 Lạc Long Quân - Thụy Khuê
+A160 Lạc Long Quân - Hoàng Hoa Thám - Bưởi
+A161 Hoàng Quốc Việt - Nguyễn Văn Huyên
+A162 Nghĩa Tân - Hoàng Quốc Việt
+A163 Hoàng Quốc Việt - Nguyễn Phong Sắc
+A164 Hoàng Quốc Việt - Phạm Tấn Tài
+A165 Trần Đăng Ninh - Nguyễn Phong Sắc
+A166 Cầu Giấy - Trần Đăng Ninh
+A167 Cầu Giấy - Trần Quý Kiên
+A168 Xuân Thủy - Nguyễn Phong Sắc
+A169 Xuân Thủy - PICO
+A170 Mai Dịch - Xuân Thủy - Phạm Hùng
+A171 Lê Đức Thọ - Hồ Tùng Mậu - Trần Vỹ
+A172 Lê Đức Thọ - Hàm Nghi
+A173 Nguyễn Trãi - Cự Lộc
+A174 Nguyễn Trãi - Khuất Duy Tiến
+A175 Trần Phú - Nguyễn Văn Lộc
+A176 Nguyễn Khuyến - Trần Phú - đường 36m
+A177 Phùng Hưng - Trần Phú (Cầu Trắng)
+A178 Phạm Văn Đồng - Hoàng Quốc Việt
+A179 Phạm Hùng - Tôn Thất Thuyết - BX Mỹ Đình
+A180 Phạm Hùng - Mễ Trì
+A181 Phạm Hùng - Đỗ Đức Dục
+A182 Phạm Hùng - TT Hội nghị Quốc gia
+A183 Phạm Hùng - Trần Duy Hưng
+A184 Lê Văn Lương - Khuất Duy Tiến
+A185 Nguyễn Xiển - Chu Văn An
+A186 Nghiêm Xuân Yêm - Cầu Dậu
+A187 Nguyễn Hữu Thọ - Nghiêm Xuân Yêm
+A188 VĐ3 - trụ T62 Hoàng Liệt
+A189 Pháp Vân - Vành Đai 3
+A190 Tam Trinh - đường vành đai 3
+A191 Lĩnh Nam - Vành Đai 3
+A192 Phạm Văn Đồng - Bến xe Nam Thăng Long
+A193 Phạm Văn Đồng - Xuân Đỉnh
+A194 Võ Văn Kiệt - Quang Minh
+A195 QL2 - Võ Văn Kiệt
+B1 Trần Đại Nghĩa - Ký túc xá đại học Bách khoa Hà Nội
+B2 Lê Duẩn - Nguyễn Thái Học
+B3 Cửa Bắc - Nguyễn Trường Tộ
+B4 Huỳnh Văn Nghệ - Nguyễn Lam
+B5 Đoàn Khuê - Đào Văn Tập
+B6 Vũ Xuân Thiều - Phúc Lợi
+B7 Cát Linh - Trịnh Hoài Đức
+B8 Nam Thăng Long - Giám 1
+B9 Hoàng Tăng Bí - Tân Xuân
+B10 Nhổn - QL32
+B11 Cầu Diễn - Văn Tiến Dũng
+B12 Văn Tiến Dũng - đường vào cq quận Bắc Từ Liêm
+B13 Tô Hiệu - Nguyễn Phong Sắc
+B14 Hoàng Minh Giám - Nguyễn Thị Thập
+B15 Trần Thái Tông - Duy Tân
+B16 Phan Văn Trường - Trần Quốc Hoàn
+B17 Nguyễn Văn Huyên - Tô Hiệu
+B18 Trung Kính - Dương Đình Nghệ - Phạm Văn Bạch
+B19 Vũ Phạm Hàm - Trung Kính
+B20 Trung Hòa - Trung Yên 3
+B21 Nguyễn Chánh - Mạc Thái Tổ
+B22 Nguyễn Thị Thập - Hoàng Đạo Thúy
+B23 Dương Đình Nghệ - Nguyễn Chánh
+B24 Hoàng Đạo Thúy - Hoàng Ngân
+B25 Nguyễn Chánh - Tú Mỡ
+B26 Nguyễn Quốc Trị - Mạc Thái Tông
+B27 Nguyễn Quốc Trị - Nguyễn Chánh
+B28 QL6 - huyện ủy Chương Mỹ
+B29 QL6 - Bưu điện Chương Mỹ
+B30 Đường 419 - trường THPT Ngô Sỹ Liêm
+B31 cụm công nghiệp Phùng - Tân Hội
+B32 Ngã 4 Biến Thế Đông Anh
+B33 QL3 - Trại Gà Nguyên Khê
+B34 Hoàng Sa - đường 82 (B2)
+B35 Trường Sa - Vực Dê
+B36 Đường Chính A - đường 23B
+B37 Đường 6 cây - Hải Bối
+B38 QL3 - Bắc Thăng Long - Vực Dê
+B39 QL3 - QL2
+B40 Gầm cầu vượt Kim Chung - Khu CN Bắc Thăng Long
+B41 Hoàng Sa - Vân Trì
+B42 đường 23B - Vân Trì
+B43 Điện Biên Phủ - Trần Phú
+B44 Hồng Tiến - Lâm Hạ
+B45 Nguyễn Cao Luyện - Trần Văn Trà
+B46 Lương Định Của - Phương Mai
+B47 Lưu Khánh Đàm - Bùi Thiện Ngộ
+B48 Yên Lãng - Thái Thịnh
+B49 Tôn Thất Tùng - ngõ 10
+B50 Hoàng Cầu - Mai Anh Tuấn
+B51 Võ Văn Dũng - Hoàng Cầu
+B52 Nguyễn Văn Linh - Khu đô thị Đặng Xá
+B53 QL5 - Đường vào nhà máy sữa HN
+B54 QL5 - Châu Quỳ
+B55 đường liên tỉnh Hưng Yên - Đông Dư - Trâu Quỳ
+B56 Đa Tốn - đường liên tỉnh Hưng Yên
+B57 Ỷ Lan - Sủi
+B58 QL5 - May 10
+B59 Quang Trung - Chu Văn An (Bưu điện Hà Đông)
+B60 Phùng Hưng - Tô Hiệu (Cầu Đen)
+B61 Tô Hiệu - Lê Lợi
+B62 Tô Hiệu - Bà Triệu
+B63 Quang Trung - Ngô Thì Nhậm
+B64 Quang Trung - Văn La
+B65 Quang Trung - Lê Trọng Tấn
+B66 Quang Trung - Ba La
+B67 Yên Nghĩa Km0+420
+B68 Tố Hữu - Vạn Phúc (đường 70)
+B69 Lê Trọng Tấn - Đường 242 (TL 72)
+B70 Lê Trọng Tấn - ParkCity
+B71 Phúc La - Cầu Bươu
+B72 Phúc La - Văn Phú Km3+560
+B73 Tố Hữu - km7+240 (Mộ Lao)
+B74 Tố Hữu - km5+360
+B75 Tố Hữu - Dương Nội
+B76 Tố Hữu - Lê Trọng Tấn
+B77 Lê Trọng Tấn - chợ La Cả
+B78 Tô Hiệu (tòa nhà Xuân Mai)
+B79 Nguyễn Văn Lộc (làng Việt kiều Châu Âu)
+B80 Phúc La - Văn Phú - khu đô thị Phú Lương
+B81 Nguyễn Thanh Bình - trường Phenikaa
+B82 Lê Trọng Tấn (km3+970) - cổng số 3 Geleximco
+B83 QL21B (km1+050) - khu đô thị The Verta
+B84 KĐT Văn Phú ngã tư LK10-TT26-LK13
+B85 đường Văn Phú - Hà Cầu
+B86 đường trục phía Nam Hà Tây cũ km1+550 (Cienco 5)
+B87 đường trục phía Nam Hà Tây cũ km1+900 (Cienco 5)
+B88 đường trục phía Nam Hà Tây cũ km2+740 (Cienco 5)
+B89 Đường 70 - Chu Văn An
+B90 Công viên cây xanh X4-TT5A đô thị Văn Phú
+B91 Ngã tư tiếp giáp công viên cây xanh - khu đô thị Văn Phú
+B92 Tô Hiệu - đường N1
+B93 Lê Duẩn - Khâm Thiên
+B94 Nguyễn Du - Trần Bình Trọng
+B95 Trần Nhân Tông - Trần Bình Trọng
+B96 Bạch Mai - Lê Thanh Nghị
+B97 Lê Thanh Nghị - Tạ Quang Bửu
+B98 Yết Kiêu - Nguyễn Du
+B99 Giải Phóng - Phương Mai
+B100 Lê Thanh Nghị - Trần Đại Nghĩa
+B101 Minh Khai - Đê Nguyễn Khoái
+B102 Minh Khai - Lạc Trung
+B103 Thanh Nhàn - Võ Thị Sáu
+B104 Bạch Mai - Hồng Mai
+B105 Ngã tư Trôi - QL32
+B106 Ngã tư Sơn Đồng (đường 422 - Sơn Đồng Vân Canh)
+B107 Lê Trọng Tấn - KĐT Nam An Khánh
+B108 QL32 (km14) - khu CN Lai Xá
+B109 Hai Bà Trưng - Lê Duẩn
+B110 Hàng Gai - Lương Văn Can
+B111 Hàng Đường - Hàng Chiếu
+B112 Hàng Buồm - Hàng Ngang
+B113 Hàng Đào - Hàng Bạc
+B114 Lương Văn Can - Hàng Bồ
+B115 Hàng Bông - Quán Sứ
+B116 Hàng Bông - Phủ Doãn
+B117 Trần Nguyên Hãn - Lý Thái Tổ
+B118 Hàng Thùng - Nguyễn Hữu Huân
+B119 Lò Sũ - Lý Thái Tổ
+B120 Lò Sũ - Hàng Vôi
+B121 Nút đi bộ Đinh Tiên Hoàng
+B122 Nút đi bộ Hàng Trống
+B123 Hàng Gai - Hàng Trống
+B124 Hàng Bông - Lý Quốc Sư
+B125 Trần Nhật Duật - Hàng Muối
+B126 Trần Quang Khải - Lò Sũ - Hàm Tử Quan
+B127 Hàng Tre - Hàng Thùng
+B128 Nút đi bộ Đinh Tiên Hoàng (Hầm cá mập)
+B129 Thanh Nhàn - Kim Ngưu
+B130 Tam Trinh - Đền Lừ
+B131 Giải Phóng - Pháp Vân (Đỗ Mười)
+B132 Giải Phóng - Nguyễn Hữu Thọ
+B133 Cầu Lủ - Khương Đình
+B134 Trương Định - Đền Lừ - Tân Mai
+B135 Bắc Linh Đàm (cầu Bắc Linh Đàm)
+B136 Sài Đồng (Km3+450-QL5)
+B137 Thạch Bàn (Km4+00_QL5)
+B138 Nguyễn Văn Linh - Việt Hưng
+B139 Ngô Gia Tự - Đức Giang
+B140 Ngô Gia Tự - Vạn Hoa
+B141 QL5 - Đường dẫn phía bắc cầu Vĩnh Tuy
+B142 Ngô Gia Tự - Nguyễn Cao Luyện
+B143 Ngô Gia Tự - Vũ Đức Thuận
+B144 Ngô Gia Tự - đường 40m
+B145 Đoàn Khuê - Việt Hưng
+B146 đường 40 - Hoàng Như Tiếp
+B147 Xuân Quan - Cổ Linh - Lâm Du
+B148 Vạn Hạnh - Đoàn Khuê
+B149 Vạn Hạnh - Nguyễn Cao Luyện
+B150 Đoàn Khuê - Nguyễn Cao Luyện
+B151 Nguyễn Lam - Chu Huy Mân
+B152 Lưu Khánh Đàm - Phúc Lợi - Mai Chí Thọ
+B153 Nguyễn Văn Cừ - bắc cầu Chương Dương
+B154 Đặng Vũ Hỷ - Thanh Am
+B155 Đường 23B - Nam Hồng Tiền Phong (ngã 4 Cổ Ngựa)
+B156 đường trục trung tâm (đường 100) - đường 23B
+B157 đường trục trung tâm (đường 100) - đường Tám Báo Thạch Đà
+B158 đường trục trung tâm (đường 100) - đường T50
+B159 đường trục trung tâm (đường 100) - đô thị Hà Phong
+B160 Đường 35 - đường 36 khu CN Mê Linh
+B161 QL23B - đường trụ sở Công an huyện Mê Linh
+B162 Tố Hữu - Lương Thế Vinh
+B163 Tố Hữu - Trung Văn
+B164 Lê Quang Đạo - ĐL Thăng Long
+B165 Phương Canh - Đường 70
+B166 Nguyễn Hoàng - Trần Bình
+B167 Nguyễn Cơ Thạch - Lưu Hữu Phước
+B168 Nguyễn Cơ Thạch - Hàm Nghi
+B169 Nguyễn Cơ Thạch - Trần Hữu Dực
+B170 Mễ Trì - Vũ Quỳnh
+B171 Hồ Tùng Mậu - Nguyễn Đổng Chi
+B172 Hồ Tùng Mậu - Nguyễn Cơ Thạch
+B173 Hàm Nghi - Nguyễn Đổng Chi
+B174 Cương Kiên - Đại Linh
+B175 Trần Hữu Dực - Xuân Phương
+B176 Hàm Nghi - Nguyễn Văn Giáp
+B177 Điện Biên Phủ - Cửa Nam
+B178 Lê Đức Thọ - Trần Hữu Dực
+B179 Đường 70 - Vinhomes Smart City
+B180 Trần Hữu Dực - khu CN Phương Canh
+B181 Quốc lộ 32 - Xã Tam Hiệp
+B182 Ngã tư Ngạch - QL32
+B183 QL32 (km35+950) - đường 419
+B184 Km32+450 - xã Phụng Thượng, Phúc Thọ
+B185 QL32 - Km30+680 xã Ngọc Tảo
+B186 QL32 (km15+300) - đường vào cục 75 - cục Tác Chiến
+B187 QL32 - cổng làng Kiều Chung - trường mầm non Phúc Thọ km36+970
+B188 Đường 419 - đường Bắc Nam km16+250
+B189 QL2 - lối ra cao tốc Nội Bài Lào Cai
+B190 QL2 - đường 35
+B191 Ngã 3 QL3 - QL18 Sóc Sơn
+B192 An Dương Vương - Đường dẫn cầu Nhật Tân (nhánh 1)
+B193 Đường 419 Km10+400 (ngã tư chùa Tây Phương)
+B194 Đường 419 - Hương Ngải, Tân Xã
+B195 Đường 419 (km5+300) - đường 420
+B196 Đường 419 (km6+00) - đường 420
+B197 QL32 - đường huyện Km33+850
+B198 Đường 419 - đường huyện Km2+100
+B199 QL21 - đường vào ĐH Quốc gia khu CN cao Hòa Lạc
+B200 Cầu Tó - Đường 70
+B201 Ngõ 83 - Ngọc Hồi
+B202 Ngõ 15 - Ngọc Hồi
+B203 Tứ Hiệp - Ngọc Hồi
+B204 Đường Cổ Điển - Nguyễn Bặc kéo dài
+B205 Nguyễn Bặc - Nguyễn Bồ
+B206 Ngõ 15 - Trần Thủ Độ
+B207 Ngô Huy Quỳnh - Bùi Thiện Ngộ
+B208 Thọ Tháp - Khúc Thừa Dụ
+B209 Nguyễn Huy Tưởng - Nguyễn Tuân
+B210 Lê Trọng Tấn - Cổng số 1 Geleximco
+B211 Cầu Khương Đình
+B212 Lê Trọng Tấn - Trần Điền
+B213 Lê Trọng Tấn - Hoàng Văn Thái
+B214 Ngụy Như Kon Tum - Nguyễn Tuân
+B215 Vương Thừa Vũ - Nguyễn Ngọc Nại
+B216 Lê Trọng Tấn - Cầu Sông Lừ
+B217 Ngụy Như Kon Tum - Lê Văn Thiêm
+B218 Giáp Hải - Lý Thánh Tông
+B219 Trung Kính - Mạc Thái Tổ
+B220 Mạc Thái Tông - Nguyễn Chánh
+B221 Láng - Cầu Yên Hòa
+B222 Văn Khê - Kiến Hưng
+B223 Kim Giang - Ngõ 460 Khương Đình
+B224 Cao Lỗ - Cổ Loa
+B225 Giải Phóng - Đại Cồ Việt
+B226 Phan Đình Phùng - Hùng Vương
+B227 Âu Cơ - Xuân Diệu (Chợ hoa Quảng Bá)
+B228 Trung Hòa - Vũ Phạm Hàm
+B229 Dương Đình Nghệ - Nguyễn Xuân Nham
+B230 Tôn Thất Thuyết - Ngõ 11 Duy Tân
+B231 Lê Văn Lương - Nguyễn Ngọc Vũ
+B232 Chùa Láng - Huỳnh Thúc Kháng
+B233 Đa Tốn - Giáp Hải
+B234 Ngã 4, Đường 6 km - Vành Đai 2 (Trường Sa)
+B235 Trương Công Giai - Ngõ 45 Trần Thái Tông
+B236 Mạc Thái Tổ - Nghiêm Xuân Nham
+B237 Sa Đôi - Đường 70
+B238 Kim Mã - Giang Văn Minh
+B239 Nam Trung Yên - A10
+B240 Lê Văn Lương - Hoàng Ngân
+B241 Minh Khai - Cổng Time City
+B242 Chả Cá - Lãn Ông
+B243 Trước cổng Bệnh viện Đại học Y
+B244 Ngã 3 Tôn Thất Tùng - Hồ Hố Mẻ
+B245 Cổng ra khu đô thị Kim Văn - Kim Lũ
+B246 Trước tòa nhà CT12C - Kim Văn - Kim Lũ
+B247 Long môn đầu tuyến
+B248 Long môn bảo tàng Quân sự Việt Nam
+B249 Hầm đường sắt
+B250 Km 11+500 (hướng Hà Nội đi Láng Hòa Lạc)
+B251 Km 14+200 cao tốc Đại Lộ Thăng Long
+B252 Km 15+000 (hướng Hà Nội đi Láng Hòa Lạc) - Cầu chui số 8
+B253 Long môn Km 20+650 (hướng Hà Nội đi Láng Hòa Lạc) - Cầu chui DS 13
+B254 Km 22+700 (hướng Hà Nội đi Láng Hòa Lạc)
+B255 Long môn lối ra cao tốc
+B256 Cầu vượt Phú Cát (hướng Láng Hòa Lạc về Hà Nội)
+B257 Km 24+100 (hướng Láng Hòa Lạc về TT Hà Nội) - Cầu chui DS 16
+B258 Km 22+780 (hướng Láng Hòa Lạc về TT Hà Nội) - Cầu chui DS 14
+B259 Km 21+400 (hướng Láng Hòa Lạc về TT Hà Nội)
+B260 Km 18+500 (hướng Láng Hòa Lạc về TT Hà Nội)
+B261 Km 15+800 (hướng Láng Hòa Lạc về TT Hà Nội) - Cổng chào Ứng Hòa
+B262 Km 13+400 (hướng Láng Hòa Lạc về TT Hà Nội) gần cầu vượt Song Phương
+B263 Km 9+400 (hướng Láng Hòa Lạc về TT Hà Nội)
+B264 Long môn ra ngoài tuyến
+B265 Km 164 Cầu Thanh Trì
+B266 Km 165 Cầu Thanh Trì
+B267 Long môn từ GL về nội thành lắp hướng sang Gia Lâm
+B268 Cột chiếu sáng trên cầu, lắp tay vươn 2.5m giám sát hướng Gia Lâm về TT Hà Nội
+B269 Gần cầu vượt ga T2 đoạn đường giới hạn tốc độ 60km/h
+B270 Km 11+005 đường Nhật Tân Nội Bài hướng lên sân bay biển giới hạn 60km/h
+B271 Cầu vượt đi bộ trước lối đi ga T1, hướng về TT, đoạn đường giới hạn tốc độ 60km/h
+B272 Trước biển giới hạn tốc độ 60km/h
+B273 Cột chiếu sáng trên cầu Thăng Long hướng về nội thành
+B274 Trước trạm thu phí hướng Hà Nội - Nội Bài
+B275 Trước trạm thu phí hướng Nội Bài - Hà Nội
+B276 Cột chiếu sáng trên Thăng Long tại vị trí lắp camera CAHN

@@ -1,0 +1,1 @@
+{"name":"canh-bao-toc-do","private":true,"type":"module","scripts":{"start":"node serve.mjs","test":"node --test test/*.test.mjs","data":"node build-data.mjs"}}
