@@ -1,0 +1,21 @@
+name: Cập nhật dữ liệu
+on:
+  schedule: [{ cron: '0 19 1,15 * *' }]
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+jobs:
+  du-lieu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --max-old-space-size=8000 build-data.mjs "Hà Nội và các tỉnh lân cận" 19.88,105.25,21.42,107.15 osm
+      - run: node --max-old-space-size=8000 build-cameras.mjs osm
+      - run: node dong-goi.mjs goi-cap-nhat
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: goi-cap-nhat }
+      - uses: actions/deploy-pages@v4
