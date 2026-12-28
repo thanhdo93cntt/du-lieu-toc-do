@@ -41,6 +41,8 @@ const PLACE = {
   // Hà Đông, An Khánh: đường đã đổi tên. Lê Trọng Tấn cũ = Lê Trọng Tấn + Dương Nội + Hoàng Tùng; Tố Hữu kéo dài = Nguyễn Thanh Bình.
   B76: ['Dương Nội', 20.96866, 105.75318, ['Đường Dương Nội', 'Phố Nguyễn Thanh Bình', 'Đường Lê Trọng Tấn', 'Phố Nguyễn Trác', 'Vòng xuyến La Khê']], B69: ['Dương Nội', 20.99332, 105.7357], B107: ['Hoàng Tùng', 21.00553, 105.73209],
   B82: ['Dương Nội', 20.98672, 105.7388], // cổng số 3 Geleximco = nút Đường 70 mới; đo km3+970 từ Quang Trung lệch 70 m
+  B210: ['Dương Nội', 20.98187, 105.7425], // ba cổng Geleximco trên trục này: nút cạnh tòa ICID (cổng 1), nút giữa, nút Đường 70 mới (cổng 3); người dùng xác nhận có camera
+  B81: ['Nguyễn Trác', 20.96286, 105.74825], // cổng Đại học Phenikaa, nút có đèn tín hiệu; người dùng xác nhận
   B77: ['Dương Nội', 20.97832, 105.74633], // làng La Cả = La Nội + Ỷ La, nút có đèn tín hiệu
   // Trục phía Nam: đo từ nút Văn Khê, cả ba rơi vào nút giao (lệch dưới 35 m)
   B86: ['trục phía Nam', 20.93929, 105.78387], B87: ['trục phía Nam', 20.93571, 105.78348], B88: ['trục phía Nam', 20.92849, 105.78362],
@@ -71,9 +73,6 @@ const RING = 'Đường cao tốc Vành đai 3 TP. Hà Nội', ZONES = [
   [['B73'], 'trên Tố Hữu, khu Mộ Lao', 20.98693, 105.77805, 56, ['Phố Tố Hữu']],
   [['B75'], 'Tố Hữu cũ (Nguyễn Thanh Bình), khu Dương Nội', 20.98023, 105.76697, 236, ['Phố Nguyễn Thanh Bình']],
   [['B75'], 'Tố Hữu cũ (Nguyễn Thanh Bình), khu Dương Nội', 20.97589, 105.76145, 56, ['Phố Nguyễn Thanh Bình']],
-  // Đại học Phenikaa nằm trên Nguyễn Trác, đoạn nối tiếp Nguyễn Thanh Bình (trường phổ thông Phenikaa ở Xuân Phương)
-  [['B81'], 'trên Nguyễn Trác, trước Đại học Phenikaa', 20.96285, 105.74825, 236, ['Phố Nguyễn Trác']],
-  [['B81'], 'trên Nguyễn Trác, trước Đại học Phenikaa', 20.96098, 105.74483, 56, ['Phố Nguyễn Trác']],
   [['B12'], 'trên Văn Tiến Dũng, gần UBND quận Bắc Từ Liêm cũ', 21.04847, 105.74898, 15, ['Đường Văn Tiến Dũng']],
   [['B12'], 'trên Văn Tiến Dũng, gần UBND quận Bắc Từ Liêm cũ', 21.04948, 105.74902, 195, ['Đường Văn Tiến Dũng']],
   [['B67'], 'trên đường Yên Nghĩa, gần Quang Trung', 20.94424, 105.73834, 20, ['Đường Yên Nghĩa']],
@@ -157,14 +156,15 @@ function heading(p, ways, hint) {
   if (Math.min(gap, 180 - gap) > 45) throw new Error('Chiều đường không khớp: ' + p + ' ' + best[1] + ' / ' + hint);
   return h;
 }
-const out = [], dropped = [], zoned = new Set(ZONES.flatMap(z => z[0]));
+const out = [], dropped = [], zoned = new Set(ZONES.flatMap(z => z[0])),
+  MOVED = new Set(['B164']); // Lê Quang Đạo - ĐL Thăng Long: thật ra là hai ngã tư, ghi lại trong camera-nguoi-dung.txt
 for (const file of readdirSync('.').filter(f => /^camera-.*\.txt$/.test(f)).sort())
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
     const m = /^([ABC]\d+) (.+)$/.exec(line.trim());
-    if (!m || (file === 'camera-ha-noi.txt' && zoned.has(m[1]))) continue;
-    const [, id, name] = m, place = file === 'camera-ha-noi.txt' ? PLACE[id] : undefined, at = /@([\d.]+),([\d.]+)$/.exec(name);
+    if (!m || (file === 'camera-ha-noi.txt' && (zoned.has(m[1]) || MOVED.has(m[1])))) continue;
+    const [, id, name] = m, place = file === 'camera-ha-noi.txt' ? PLACE[id] : undefined, at = /@([\d.]+),([\d.]+)(?: h(\d+))?(?: \[(.+)\])?$/.exec(name);
     let point = null, on = [];
-    if (at) { // danh sách có sẵn toạ độ: "tên @vĩ,kinh"
+    if (at) { // danh sách có sẵn toạ độ: "tên @vĩ,kinh h<chiều xe chạy> [đường|đường]", hai phần sau không bắt buộc
       point = [+at[1] * KY, +at[2] * KX]; on = [];
     } else if (Array.isArray(place)) {
       const p = [place[1] * KY, place[2] * KX], near = (find(place[0]) ?? []).map(w => snap(p, w)).sort((a, b) => a[0] - b[0])[0];
@@ -182,9 +182,9 @@ for (const file of readdirSync('.').filter(f => /^camera-.*\.txt$/.test(f)).sort
     }
     if (!point) { dropped.push(`${id} ${name}`); continue; }
     // Đường nêu trong tên, cộng các nhánh khác cùng đổ về nút (phố đổi tên ngay tại nút). Không tính ngõ, cầu vượt, hầm, cao tốc.
-    const names = Array.isArray(place) && place[3] ? place[3] : [...new Set([...on.filter(w => w.n && off(point, w) < 150), ...all.filter(w => w.n && (w.own || at) && off(point, w) < 35)].map(w => w.n))];
+    const names = at?.[4] ? at[4].split('|') : Array.isArray(place) && place[3] ? place[3] : [...new Set([...on.filter(w => w.n && off(point, w) < 150), ...all.filter(w => w.n && (w.own || at) && off(point, w) < 35)].map(w => w.n))];
     if (!names.length) { dropped.push(`${id} ${name} (đường không tên)`); continue; }
-    out.push([(point[0] / KY).toFixed(5), (point[1] / KX).toFixed(5), id[0] === 'B' ? 'B' : 'A', name.replace(/\s*@.*$/, ''), names.join('|'), file === 'camera-ha-noi.txt' && DIR[id] != null ? heading(point, on, DIR[id]) : ''].join('\t'));
+    out.push([(point[0] / KY).toFixed(5), (point[1] / KX).toFixed(5), id[0] === 'B' ? 'B' : 'A', name.replace(/\s*@.*$/, ''), names.join('|'), file === 'camera-ha-noi.txt' && DIR[id] != null ? heading(point, on, DIR[id]) : at?.[3] ?? ''].join('\t'));
   }
 for (const [, name, lat, lon, h, on] of ZONES) out.push([lat.toFixed(5), lon.toFixed(5), 'V', name, on.join('|'), h].join('\t'));
 // Camera tốc độ trên OpenStreetMap, trừ chỗ đã có trong danh sách
