@@ -16,20 +16,25 @@ const MORE = bbox === '19.88,105.25,21.42,107.15' ? [[21.2, 104.6, 21.8, 105.4],
 
 /* ---------- Tải, chia nhỏ để máy chủ không quá tải ---------- */
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Máy chủ chính hay bận (HTTP 429, 504): chờ rồi thử lại, xen kẽ máy chủ dự phòng. Dự phòng cũ quá 3 ngày thì không dùng.
+const SERVERS = (process.env.OVERPASS ?? 'https://overpass-api.de/api/interpreter,https://maps.mail.ru/osm/tools/overpass/api/interpreter').split(',');
+const START = Date.now(), PAUSE = Number(process.env.PAUSE ?? 30000);
 async function download(body, file) {
   if (existsSync(file)) return;
   const query = `[out:json][timeout:170];${body}`;
-  for (let i = 1; i <= 6; i++) {
+  for (let i = 1; Date.now() - START < 70 * 60000 && i <= 24; i++) {
+    const url = SERVERS[i % 3 ? 0 : SERVERS.length - 1]; // cứ hai lần máy chủ chính thì một lần dự phòng
     try {
-      const res = await fetch('https://overpass-api.de/api/interpreter', { method: 'POST', headers: { 'User-Agent': 'osm-speed-limit-builder/0.1' }, body: new URLSearchParams({ data: query }) });
+      const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': 'osm-speed-limit-builder/0.1' }, body: new URLSearchParams({ data: query }), signal: AbortSignal.timeout(240000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const text = await res.text(), { remark } = JSON.parse(text);
+      const text = await res.text(), { remark, osm3s } = JSON.parse(text);
       if (remark) throw new Error(remark); // hết giờ/bộ nhớ, dù HTTP vẫn là 200
-      writeFileSync(file, text);
-      return await sleep(2000);
-    } catch (e) { console.log(`${file}: ${String(e.message).slice(0, 100)}, thử lại`); await sleep(20000 * i); }
+      if (!(Date.now() - Date.parse(osm3s?.timestamp_osm_base) < 3 * 86400000)) throw new Error('dữ liệu máy chủ quá cũ');
+      writeFileSync(file, text); console.log(`đã tải ${file}`);
+      return await sleep(PAUSE / 10);
+    } catch (e) { console.log(`${file}: ${new URL(url).host} ${String(e.message).slice(0, 100)}, thử lại lần ${i}`); await sleep(Math.min(i, 4) * PAUSE); }
   }
-  throw new Error(`Không tải được ${file}`);
+  throw new Error(`Không tải được ${file}. Máy chủ bản đồ đang quá tải, hãy chạy lại sau vài giờ`);
 }
 const found = new Map();
 let osmDate = null;
