@@ -1,0 +1,108 @@
+# Camera ngoài Hà Nội, chỉ lấy điểm có cơ quan nhà nước hoặc báo chính thống nêu. A = đang dùng, B = dự kiến, V = đầu đoạn.
+# Dạng: mã tên @vĩ độ,kinh độ h<chiều xe chạy> [đường|đường]; hai phần sau không bắt buộc.
+
+# Hải Phòng: 10 nút dùng từ 19/3/2025, 20 nút thêm sau đó. https://baovephapluat.vn/giao-thong/nhung-nut-giao-thong-nao-co-camera-phat-nguoi-o-hai-phong-174777.html
+A1 Lạch Tray - Nguyễn Bình @20.83837,106.69512
+A2 Mê Linh - Hai Bà Trưng @20.85314,106.68024
+A3 Tô Hiệu - Trần Nguyên Hãn @20.84936,106.67133
+A4 Nguyễn Đức Cảnh - Trần Nguyên Hãn @20.85401,106.67030
+A5 Phạm Văn Đồng - ĐT363 @20.79287,106.71541
+A6 Lê Thánh Tông - Đà Nẵng @20.86122,106.72206
+A7 Phan Đăng Lưu - Hoàng Quốc Việt @20.81389,106.62379
+A8 Ngã ba Sở Dầu (Hùng Vương - Tôn Đức Thắng) @20.87121,106.65396
+A9 Võ Nguyên Giáp - Bùi Viện @20.82493,106.68932 [Đường Võ Nguyên Giáp|Đường Bùi Viện]
+A10 Lạch Tray - Nguyễn Bỉnh Khiêm @20.84067,106.69404
+A11 Lạch Tray - An Đà - Đình Đông @20.84350,106.69271
+A12 Lạch Tray - Lê Lợi @20.85216,106.68606
+A13 Cầu Đất - Lương Khánh Thiện @20.85387,106.68393
+A14 Cầu Đất - Trần Phú @20.85595,106.68168
+A15 Hoàng Văn Thụ - Quang Trung @20.85674,106.68149
+A16 Hoàng Văn Thụ - Trần Quang Khải @20.85992,106.68136
+A17 Hoàng Văn Thụ - Điện Biên Phủ @20.86167,106.68136
+A18 Hoàng Văn Thụ - Nguyễn Tri Phương @20.86361,106.68132
+A19 Mê Linh - Nguyễn Đức Cảnh @20.85572,106.67994
+A20 Mê Linh - Tô Hiệu @20.85125,106.68058
+A21 Tô Hiệu - Cát Cụt @20.85047,106.67713
+A22 Nguyễn Văn Linh - Võ Nguyên Giáp @20.83459,106.68318
+A23 Lê Hồng Phong - Nguyễn Bỉnh Khiêm @20.84412,106.70951
+A24 Trần Nguyên Hãn - Nguyễn Công Hòa @20.84520,106.67065
+A25 Trần Phú - Điện Biên Phủ @20.86156,106.68895
+A26 ĐT351 - Nguyễn Trường Tộ @20.84511,106.62003
+A27 Lê Lai - Lê Thánh Tông @20.86672,106.70118
+
+# Thái Bình: 6 nút dùng từ 3/2021, 2 điểm dự kiến từ 2024. https://atgt.baogiaothong.vn/thai-binh-co-them-4-diem-lap-camera-de-phat-nguoi-vi-pham-giao-thong-19224051106531819.htm
+A28 Trần Thái Tông - Lý Bôn @20.45064,106.33461
+A29 Ngã tư Gia Lễ (QL10 - QL39) @20.49574,106.36075
+A30 Ngã tư Thiên Trường Plaza (Hoàng Văn Thái - Vành đai 1) @20.43773,106.36039
+A31 Ngã tư Phúc Khánh @20.43852,106.32195
+A32 Ngã tư Tân Bình (QL10 - ĐT454) @20.47029,106.31911
+A33 Ngã tư An Tập (Lý Bôn - Quang Trung) @20.44428,106.33782
+B34 Ngã ba Đông Hưng, chân cầu Nguyễn (QL10 - QL39) @20.55687,106.35480
+B35 Chân cầu Hòa Bình (QL10) @20.47682,106.33480 [Cầu Hòa Bình|Quốc lộ 10|Đường Long Hưng]
+
+# Hải Dương: thí điểm từ 3/2022. https://mt.gov.vn/vn/tin-tuc/79516/hai-duong--lap-dat-thi-diem-camera-giao-thong-thong-minh-tai-tp-hai-duong.aspx
+A36 Ngô Quyền - Nguyễn Lương Bằng, Hải Dương @20.93746,106.31456
+A37 Ngã tư Hải Tân, Hải Dương @20.92245,106.32985
+A38 Đại lộ Võ Nguyên Giáp, gần cầu Lộ Cương @20.91658,106.29453 h0 [Đại lộ Võ Nguyên Giáp]
+
+# Hưng Yên: nút Phố Nối. https://congan.hungyen.gov.vn/nhieu-chuyen-bien-tich-cuc-tu-viec-ap-dung-camera-phat-nguoi-c217543.html
+A39 Ngã tư Phố Nối (QL5 - QL39) @20.93114,106.06609
+
+# Yên Bái: 7 nút và 2 đường đo tốc độ, từ 1/3/2023. https://www.baoyenbai.com.vn/228/259190/Tu-13-Yen-Bai-chinh-thuc-phat-nguoi-vi-pham-giao-thong-tai-9-diem-lap-dat-camera-giam-sat-giao-thong.aspx
+A40 Ngã tư quán Đá (Trần Phú - Âu Cơ), Yên Bái @21.72012,104.91902
+A41 Ngã tư Km 5 (Điện Biên - Yên Ninh), Yên Bái @21.72195,104.91191
+A42 Ngã tư Km 4 (Điện Biên - Quang Trung), Yên Bái @21.71508,104.90783
+A43 Ngã năm Cao Lanh, Yên Bái @21.71137,104.88724
+A44 Ngã tư Nam Cường, Yên Bái @21.71472,104.87884
+A45 Ngã tư Bệnh viện Sản Nhi, Yên Bái @21.72620,104.89303
+A46 Ngã tư Km 12 (Nguyễn Tất Thành - Đại Đồng), Yên Bình @21.72636,104.96157
+
+# Cao tốc Nội Bài - Lào Cai: camera của Cục CSGT, vị trí đo theo km trên bản đồ. https://baoxaydung.vn/hai-loi-vi-pham-pho-bien-nhat-bi-camera-ai-ghi-nhan-tren-cao-toc-noi-bai-lao-cai-192260428224121107.htm
+A47 Cao tốc Nội Bài - Lào Cai Km12 @21.27049,105.68658 [Đường cao tốc Hà Nội - Lào Cai]
+A48 Cao tốc Nội Bài - Lào Cai Km20 @21.32791,105.64049 [Đường cao tốc Hà Nội - Lào Cai]
+
+# Nguồn chỉ nêu tên đường: báo ở đầu đoạn và nhắc lại mỗi khoảng 3 km, theo từng chiều.
+# Việt Trì (91 vị trí): https://vov.gov.vn/phu-tho-lap-dat-200-camera-phat-nguoi-tren-duong-pho-dtnew-93548
+# Phủ Lý: https://baohanam.com.vn/moi-truong-do-thi/phu-ly-tang-cuong-phat-nguoi-phuong-tien-vi-pham-luat-giao-thong-110099.html
+V100 trên đường Hùng Vương, Việt Trì @21.30300,105.44309 h314 [Đường Hùng Vương]
+V101 trên đường Hùng Vương, Việt Trì @21.30455,105.41180 h286 [Đường Hùng Vương]
+V102 trên đường Hùng Vương, Việt Trì @21.31741,105.38885 h322 [Đường Hùng Vương]
+V103 trên đường Hùng Vương, Việt Trì @21.33712,105.37100 h296 [Đường Hùng Vương]
+V104 trên đường Hùng Vương, Việt Trì @21.35645,105.35306 h329 [Đường Hùng Vương]
+V105 trên đường Hùng Vương, Việt Trì @21.36832,105.33404 h89 [Đường Hùng Vương]
+V106 trên đường Hùng Vương, Việt Trì @21.35419,105.35602 h125 [Đường Hùng Vương]
+V107 trên đường Hùng Vương, Việt Trì @21.33458,105.37385 h145 [Đường Hùng Vương]
+V108 trên đường Hùng Vương, Việt Trì @21.31498,105.39183 h118 [Đường Hùng Vương]
+V109 trên đường Hùng Vương, Việt Trì @21.30439,105.41627 h91 [Đường Hùng Vương]
+V110 trên đường Nguyễn Tất Thành, Việt Trì @21.30641,105.43039 h306 [Đường Nguyễn Tất Thành]
+V111 trên đường Nguyễn Tất Thành, Việt Trì @21.32122,105.40244 h296 [Đường Nguyễn Tất Thành]
+V112 trên đường Nguyễn Tất Thành, Việt Trì @21.34059,105.37711 h323 [Đường Nguyễn Tất Thành]
+V113 trên đường Nguyễn Tất Thành, Việt Trì @21.35110,105.34644 h290 [Đường Nguyễn Tất Thành]
+V114 trên đường Nguyễn Tất Thành, Việt Trì @21.36001,105.31931 h142 [Đường Nguyễn Tất Thành]
+V115 trên đường Nguyễn Tất Thành, Việt Trì @21.34965,105.35020 h112 [Đường Nguyễn Tất Thành]
+V116 trên đường Nguyễn Tất Thành, Việt Trì @21.33672,105.37936 h136 [Đường Nguyễn Tất Thành]
+V117 trên đường Nguyễn Tất Thành, Việt Trì @21.32007,105.40594 h93 [Đường Nguyễn Tất Thành]
+V118 trên đường Âu Cơ, Yên Bái @21.64859,104.89319 h46 [Đường Âu Cơ]
+V119 trên đường Âu Cơ, Yên Bái @21.66853,104.91116 h39 [Đường Âu Cơ]
+V120 trên đường Âu Cơ, Yên Bái @21.68877,104.92854 h359 [Đường Âu Cơ]
+V121 trên đường Âu Cơ, Yên Bái @21.71500,104.92535 h140 [Đường Âu Cơ]
+V122 trên đường Âu Cơ, Yên Bái @21.68562,104.92723 h220 [Đường Âu Cơ]
+V123 trên đường Âu Cơ, Yên Bái @21.66587,104.90858 h222 [Đường Âu Cơ]
+V124 trên đường Nguyễn Tất Thành, Yên Bái @21.72191,104.91417 h86 [Đường Nguyễn Tất Thành]
+V125 trên đường Nguyễn Tất Thành, Yên Bái @21.72825,104.93850 h95 [Đường Nguyễn Tất Thành]
+V126 trên đường Nguyễn Tất Thành, Yên Bái @21.72679,104.95992 h284 [Đường Nguyễn Tất Thành]
+V127 trên đường Nguyễn Tất Thành, Yên Bái @21.72845,104.93469 h266 [Đường Nguyễn Tất Thành]
+V128 trên đường Biên Hòa, Phủ Lý @20.54308,105.92039 h282 [Đường Biên Hòa]
+V129 trên đường Biên Hòa, Phủ Lý @20.54419,105.91559 h104 [Đường Biên Hòa]
+V130 trên đường Lê Duẩn, Phủ Lý @20.53155,105.92238 h61 [Đường Lê Duẩn]
+V131 trên đường Lê Duẩn, Phủ Lý @20.53933,105.94548 h276 [Đường Lê Duẩn]
+V132 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.85777,106.66454 h336 [Đường Hùng Vương]
+V133 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.87642,106.64397 h268 [Đường Hùng Vương]
+V134 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.88536,106.61830 h329 [Đường Hùng Vương]
+V135 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.89205,106.59615 h114 [Đường Hùng Vương]
+V136 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.88183,106.62095 h128 [Đường Hùng Vương]
+V137 trên đường Hùng Vương, Hải Phòng (đo tốc độ) @20.87547,106.64757 h114 [Đường Hùng Vương]
+V138 trên đường Phạm Văn Đồng, Hải Phòng (đo tốc độ) @20.72580,106.77300 h310 [Đường Phạm Văn Đồng]
+V139 trên đường Phạm Văn Đồng, Hải Phòng (đo tốc độ) @20.74480,106.75617 h326 [Đường Phạm Văn Đồng]
+V145 trên đường Phạm Văn Đồng, Hải Phòng (đo tốc độ) @20.78062,106.72552 h141 [Đường Phạm Văn Đồng]
+V146 trên đường Phạm Văn Đồng, Hải Phòng (đo tốc độ) @20.76125,106.74221 h141 [Đường Phạm Văn Đồng]
