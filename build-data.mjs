@@ -11,6 +11,8 @@ const [name = 'Hà Nội và các tỉnh lân cận', bbox = '19.88,105.25,21.42
 const box = bbox.split(',').map(Number), [S, W, N, E] = box;
 if (box.length !== 4 || box.some(Number.isNaN) || S >= N || W >= E) throw new Error('Vùng phải là nam,tây,bắc,đông');
 mkdirSync(dir, { recursive: true });
+/** Phần nối thêm vào vùng mặc định: trục Hà Nội - Lào Cai (cao tốc, QL2, QL70, Sa Pa). Cạnh nằm trên lưới ô 0,2°. */
+const MORE = bbox === '19.88,105.25,21.42,107.15' ? [[21.2, 104.6, 21.8, 105.4], [21.8, 104.2, 22.2, 105.0], [22.2, 103.8, 22.6, 104.6]] : [];
 
 /* ---------- Tải, chia nhỏ để máy chủ không quá tải ---------- */
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -29,9 +31,9 @@ async function download(body, file) {
   }
   throw new Error(`Không tải được ${file}`);
 }
-const ny = Math.ceil((N - S) / 0.4), nx = Math.ceil((E - W) / 0.5), found = new Map();
+const found = new Map();
 let osmDate = null;
-for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+for (const [S, W, N, E] of [box, ...MORE]) for (let ny = Math.ceil((N - S) / 0.4 - 1e-9), nx = Math.ceil((E - W) / 0.5 - 1e-9), j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
   const b = [S + (N - S) * j / ny, W + (E - W) * i / nx, S + (N - S) * (j + 1) / ny, W + (E - W) * (i + 1) / nx].map(v => v.toFixed(4)).join(',');
   const file = join(dir, b.replaceAll(',', '_') + '.json');
   await download(`way(${b})[highway~"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$"];out tags geom;`, file);
@@ -39,18 +41,35 @@ for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
   if (date && (!osmDate || date < osmDate)) osmDate = date;
   for (const e of raw.elements) if (!found.has(e.id)) found.set(e.id, e);
 }
-const extra = async (what, body) => { const file = join(dir, `${what}_${bbox.replaceAll(',', '_')}.json`); await download(body, file); return JSON.parse(readFileSync(file, 'utf8')).elements; };
-const cities = await extra('thanh-pho', `node(${bbox})[place=city];out;`);
-const lands = await extra('dat-o', `way(${bbox})[landuse~"^(residential|commercial|retail)$"];out geom qt;`);
-await extra('camera', `node(${bbox})[highway=speed_camera];out;`); // build-cameras.mjs dùng
+const extra = async (what, body) => {
+  const all = new Map();
+  for (const b of [bbox, ...MORE.map(String)]) {
+    const file = join(dir, `${what}_${b.replaceAll(',', '_')}.json`); await download(body(b), file);
+    for (const e of JSON.parse(readFileSync(file, 'utf8')).elements) all.set(e.id, e);
+  }
+  return [...all.values()];
+};
+const cities = await extra('thanh-pho', b => `node(${b})[place=city];out;`);
+const lands = await extra('dat-o', b => `way(${b})[landuse~"^(residential|commercial|retail)$"];out geom qt;`);
+await extra('camera', b => `node(${b})[highway=speed_camera];out;`); // build-cameras.mjs dùng
 if (!found.size) throw new Error('Không có đường nào trong vùng này');
 
 /* ---------- Đọc thẻ ---------- */
 const KX = 111320 * Math.cos((S + N) / 2 * Math.PI / 180), KY = 111320;
 /** Số mới theo thông báo, thay số cũ trên OpenStreetMap. Mỗi dòng phải có nguồn.
  *  Cầu Nhật Tân: thí điểm 27/9/2026 - 27/3/2027, ô tô 80 cả ba làn, làn xe máy 40. Hết thí điểm thì xem lại.
- *  https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-toc-do-tren-cau-nhat-tan-tu-ngay-279-post990859.html */
-const NEWS = [['Cầu Nhật Tân', { s: 80, sc: 80, sm: 40 }]];
+ *  https://nhandan.vn/ha-noi-thi-diem-dieu-chinh-toc-do-tren-cau-nhat-tan-tu-ngay-279-post990859.html
+ *  Cao tốc Nội Bài - Yên Bái: tối đa 100 từ 10/11/2025, thay 120 (hầm QL2, cầu Sông Lô, cầu Sông Hồng 80); 2026 camera Km20 vẫn phạt từ 105.
+ *  https://baolaocai.vn/thi-diem-phan-lan-tren-cao-toc-noi-bai-lao-cai-post886564.html
+ *  https://congthuong.vn/camera-ai-bat-loi-gan-3-800-chu-xe-bi-phat-nguoi-tren-cao-toc-454389.html
+ *  Yên Bái, đường Âu Cơ và Nguyễn Tất Thành: 60, trừ xe gắn máy.
+ *  https://www.baoyenbai.com.vn/228/259190/Tu-13-Yen-Bai-chinh-thuc-phat-nguoi-vi-pham-giao-thong-tai-9-diem-lap-dat-camera-giam-sat-giao-thong.aspx */
+const YB = p => p[0][0] > 2164000 && p[0][0] < 2175000 && p[0][1] > 10486000 && p[0][1] < 10498000;
+const NEWS = [
+  ['Cầu Nhật Tân', () => true, { s: 80, sc: 80, sm: 40 }],
+  ['Đường cao tốc Hà Nội - Lào Cai', (p, w) => w.s === 120, { s: 100 }],
+  ['Đường Âu Cơ', YB, { s: 60 }], ['Đường Nguyễn Tất Thành', YB, { s: 60 }],
+];
 /** Làn không có tên trên bản đồ, nằm song song và cùng đường với làn ngược chiều đã có tên. */
 const NAMES = { 777614207: 'Đường 70 mới' }; // chiều Aeon Mall Hà Đông ra Lê Trọng Tấn
 const ways = [];
@@ -69,7 +88,7 @@ for (const { id, tags: t, geometry } of [...found.values()].sort((a, b) => a.id 
     const v = t[tag] && parseSpeed(t[tag]);
     if (v && v >= 5 && v % 5 === 0) w[key] = v; // số lẻ như 87, 89, 2 là gõ nhầm, coi như chưa có
   }
-  Object.assign(w, NEWS.find(([name]) => t.name?.startsWith(name))?.[1]);
+  Object.assign(w, NEWS.find(([name, when]) => t.name?.startsWith(name) && when(p, w))?.[2]);
   w.km = 0;
   for (let k = 1; k < p.length; k++) w.km += Math.hypot((p[k][0] - p[k - 1][0]) * KY, (p[k][1] - p[k - 1][1]) * KX) / 1e8;
   ways.push(w);
@@ -192,11 +211,12 @@ for (const w of ways) {
 let bytes = 0, count = 0;
 for (const [k, list] of tiles) {
   const [j, i] = k.split('_').map(Number);
-  const bb = [Math.max(S, j / TILE - PAD), Math.max(W, i / TILE - PAD), Math.min(N, (j + 1) / TILE + PAD), Math.min(E, (i + 1) / TILE + PAD)];
-  if (j / TILE >= N || (j + 1) / TILE <= S || i / TILE >= E || (i + 1) / TILE <= W) continue; // ô nằm hẳn ngoài vùng
+  const over = [box, ...MORE].filter(([S, W, N, E]) => !(j / TILE >= N - 1e-9 || (j + 1) / TILE <= S + 1e-9 || i / TILE >= E - 1e-9 || (i + 1) / TILE <= W + 1e-9));
+  if (!over.length) continue; // ô nằm hẳn ngoài vùng
+  const side = (f, k) => f(...over.map(b => b[k])), bb = [Math.max(side(Math.min, 0), j / TILE - PAD), Math.max(side(Math.min, 1), i / TILE - PAD), Math.min(side(Math.max, 2), (j + 1) / TILE + PAD), Math.min(side(Math.max, 3), (i + 1) / TILE + PAD)];
   const b = encode(list, bb); writeFileSync(new URL(k + '.bin', out), b); bytes += b.length; count++;
 }
-writeFileSync(new URL('info.json', out), JSON.stringify({ name, bbox: box, osmDate, ways: ways.length }));
+writeFileSync(new URL('info.json', out), JSON.stringify({ name, bbox: box, more: MORE, osmDate, ways: ways.length }));
 
 /* ---------- Báo cáo ---------- */
 const km = f => Math.round(ways.reduce((n, w) => n + (f(w) ? w.km : 0), 0)), main = w => MAIN.test(w.h);
