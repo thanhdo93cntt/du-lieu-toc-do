@@ -1,0 +1,5 @@
+1	18	0.18	15814690	d4493af695e933d46efe5788259da08fc8e4f122c20b5479a124de3c46f39eeb
+- Báo khi có bản app mới.
+- Thêm bản đồ trục Hà Nội - Lào Cai: cao tốc, QL2, QL70, Yên Bái, Sa Pa.
+- Thêm camera ở Hải Phòng, Thái Bình, Hải Dương, Phố Nối, Phủ Lý, Việt Trì, Yên Bái và cao tốc Nội Bài - Lào Cai.
+- Cao tốc Nội Bài - Yên Bái: giới hạn 100 thay cho 120.
