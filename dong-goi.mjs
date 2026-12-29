@@ -16,10 +16,17 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const out = process.argv[2] ?? 'goi-cap-nhat', { files, text } = manifest();
   // Chặn gói hỏng: dữ liệu tải về bị cụt thì thà giữ bản cũ.
   const ways = files.filter(f => f.endsWith('.bin')).reduce((n, f) => n + new RoadIndex(decodeRoads(readFileSync(join(data, f)))).ways.length, 0), cams = parseCameras(readFileSync(join(data, 'cameras.txt'), 'utf8')).length;
-  if (!(files.length >= 75 && ways >= 500000 && cams >= 350)) throw new Error(`Dữ liệu thiếu: ${files.length} tệp, ${ways} đoạn, ${cams} camera`);
+  if (!(files.length >= 100 && ways >= 560000 && cams >= 450)) throw new Error(`Dữ liệu thiếu: ${files.length} tệp, ${ways} đoạn, ${cams} camera`);
   mkdirSync(out, { recursive: true });
   for (const f of files) copyFileSync(join(data, f), join(out, f));
   writeFileSync(join(out, 'danh-sach.txt'), text);
   if (!existsSync(join(out, 'index.html'))) writeFileSync(join(out, 'index.html'), '<!doctype html><meta charset="utf-8"><title>Dữ liệu cảnh báo tốc độ</title><p>Dữ liệu đường © những người đóng góp <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, giấy phép ODbL.</p>\n');
   console.log(`${files.length} tệp, ${ways} đoạn, ${cams} camera → ${out}`);
+  // Bản cài mới, nếu có trong kho: chỉ đăng khi tệp APK đúng với ban-moi.txt. Thiếu hoặc lệch thì vẫn đăng dữ liệu.
+  const apk = 'canh-bao-toc-do.apk', note = 'ban-moi.txt';
+  if (existsSync(apk) && existsSync(note)) {
+    const b = readFileSync(apk), f = readFileSync(note, 'utf8').split('\n')[0].trim().split('\t');
+    if (+f[3] === b.length && f[4] === createHash('sha256').update(b).digest('hex')) { for (const x of [apk, note]) copyFileSync(x, join(out, x)); console.log('Kèm bản app ' + f[2]); }
+    else console.log('BỎ QUA bản app: canh-bao-toc-do.apk không khớp ban-moi.txt, hãy tải lên lại cả hai tệp');
+  } else console.log('Kho chưa có bản app để báo');
 }
