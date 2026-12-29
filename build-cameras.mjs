@@ -10,6 +10,7 @@ import { join } from 'node:path';
 const dir = process.argv[2] ?? join(tmpdir(), 'osm-duong');
 const KY = 111320, KX = 103950, CENTER = [21.025, 105.835];
 const BOX = [20.85, 105.45, 21.32, 106.0]; // Hà Nội, để không khớp nhầm phố trùng tên ở tỉnh khác
+const inBox = (y, x) => y > BOX[0] && y < BOX[2] && x > BOX[1] && x < BOX[3], cell = (y, x) => Math.floor(y * 100) + '_' + Math.floor(x * 100);
 
 const fold = s => s.normalize('NFC').toLowerCase()
   .replace(/òa/g, 'oà').replace(/óa/g, 'oá').replace(/ủy/g, 'uỷ').replace(/úy/g, 'uý').replace(/ùy/g, 'uỳ').replace(/ụy/g, 'uỵ')
@@ -101,13 +102,20 @@ const RING = 'Đường cao tốc Vành đai 3 TP. Hà Nội', ZONES = [
 // Phố trùng tên trong Hà Nội: chọn nút gần Hà Đông thay vì gần trung tâm
 const HA_DONG = new Set(['A175', 'A176', 'A177', 'B59', 'B60', 'B61', 'B62', 'B63', 'B64', 'B65', 'B66']);
 
-const all = [], roads = new Map(), seen = new Set();
+// Điểm ngoài Hà Nội có sẵn toạ độ: chỉ cần các đường ở gần, để riêng cho khỏi lẫn với phố trùng tên trong Hà Nội
+const spots = readdirSync('.').filter(f => /^camera-.*\.txt$/.test(f)).flatMap(f => [...readFileSync(f, 'utf8').matchAll(/@([\d.]+),([\d.]+)/g)].map(m => [+m[1], +m[2]]));
+for (const f of readdirSync(dir)) if (/^camera_.*\.json$/.test(f)) for (const n of JSON.parse(readFileSync(join(dir, f), 'utf8')).elements) spots.push([n.lat, n.lon]);
+const cells = new Set(spots.filter(([y, x]) => !inBox(y, x)).flatMap(([y, x]) => [-1, 0, 1].flatMap(i => [-1, 0, 1].map(j => cell(y + i * .01, x + j * .01)))));
+const all = [], outer = [], roads = new Map(), seen = new Set();
 for (const f of readdirSync(dir)) if (/^\d.*\.json$/.test(f))
   for (const w of JSON.parse(readFileSync(join(dir, f), 'utf8')).elements) {
     const t = w.tags, g = (w.geometry ?? []).filter(Boolean);
-    if (seen.has(w.id) || g.length < 2 || !g.some(p => p.lat > BOX[0] && p.lat < BOX[2] && p.lon > BOX[1] && p.lon < BOX[3])) continue;
+    if (seen.has(w.id) || g.length < 2) continue;
+    const home = g.some(p => inBox(p.lat, p.lon)), out = !home && w.tags && g.some((p, i) => cells.has(cell(p.lat, p.lon)) || (i && cells.has(cell((p.lat + g[i - 1].lat) / 2, (p.lon + g[i - 1].lon) / 2))));
+    if (!home && !out) continue;
     seen.add(w.id);
     const p = g.map(q => [q.lat * KY, q.lon * KX]), way = { n: t.name, p, own: !/^(ngõ|ngách|hẻm|ngo)\s/i.test(t.name ?? '') && !/^motorway/.test(t.highway) && !(t.bridge && t.bridge !== 'no') && !(t.tunnel && t.tunnel !== 'no') };
+    if (!home) { outer.push(way); continue; }
     all.push(way);
     for (const k of new Set([t.name, t.alt_name, t.old_name, ...(t.ref ?? '').split(';')].filter(Boolean).map(fold))) {
       if (!roads.has(k)) roads.set(k, []);
@@ -160,7 +168,7 @@ const out = [], dropped = [], zoned = new Set(ZONES.flatMap(z => z[0])),
   MOVED = new Set(['B164']); // Lê Quang Đạo - ĐL Thăng Long: thật ra là hai ngã tư, ghi lại trong camera-nguoi-dung.txt
 for (const file of readdirSync('.').filter(f => /^camera-.*\.txt$/.test(f)).sort())
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
-    const m = /^([ABC]\d+) (.+)$/.exec(line.trim());
+    const m = /^([ABCV]\d+) (.+)$/.exec(line.trim());
     if (!m || (file === 'camera-ha-noi.txt' && (zoned.has(m[1]) || MOVED.has(m[1])))) continue;
     const [, id, name] = m, place = file === 'camera-ha-noi.txt' ? PLACE[id] : undefined, at = /@([\d.]+),([\d.]+)(?: h(\d+))?(?: \[(.+)\])?$/.exec(name);
     let point = null, on = [];
@@ -182,17 +190,16 @@ for (const file of readdirSync('.').filter(f => /^camera-.*\.txt$/.test(f)).sort
     }
     if (!point) { dropped.push(`${id} ${name}`); continue; }
     // Đường nêu trong tên, cộng các nhánh khác cùng đổ về nút (phố đổi tên ngay tại nút). Không tính ngõ, cầu vượt, hầm, cao tốc.
-    const names = at?.[4] ? at[4].split('|') : Array.isArray(place) && place[3] ? place[3] : [...new Set([...on.filter(w => w.n && off(point, w) < 150), ...all.filter(w => w.n && (w.own || at) && off(point, w) < 35)].map(w => w.n))];
+    const names = at?.[4] ? at[4].split('|') : Array.isArray(place) && place[3] ? place[3] : [...new Set([...on.filter(w => w.n && off(point, w) < 150), ...(at && !inBox(+at[1], +at[2]) ? outer.filter(w => !/^Cầu vượt/.test(w.n)) : all).filter(w => w.n && (w.own || at) && off(point, w) < 35)].map(w => w.n))];
     if (!names.length) { dropped.push(`${id} ${name} (đường không tên)`); continue; }
-    out.push([(point[0] / KY).toFixed(5), (point[1] / KX).toFixed(5), id[0] === 'B' ? 'B' : 'A', name.replace(/\s*@.*$/, ''), names.join('|'), file === 'camera-ha-noi.txt' && DIR[id] != null ? heading(point, on, DIR[id]) : at?.[3] ?? ''].join('\t'));
+    out.push([(point[0] / KY).toFixed(5), (point[1] / KX).toFixed(5), id[0] === 'B' || id[0] === 'V' ? id[0] : 'A', name.replace(/\s*@.*$/, ''), names.join('|'), file === 'camera-ha-noi.txt' && DIR[id] != null ? heading(point, on, DIR[id]) : at?.[3] ?? ''].join('\t'));
   }
 for (const [, name, lat, lon, h, on] of ZONES) out.push([lat.toFixed(5), lon.toFixed(5), 'V', name, on.join('|'), h].join('\t'));
 // Camera tốc độ trên OpenStreetMap, trừ chỗ đã có trong danh sách
 const listed = out.map(l => l.split('\t')).map(f => [f[0] * KY, f[1] * KX]);
 for (const f of readdirSync(dir)) if (/^camera_.*\.json$/.test(f))
   for (const n of JSON.parse(readFileSync(join(dir, f), 'utf8')).elements) {
-    if (!(n.lat > BOX[0] && n.lat < BOX[2] && n.lon > BOX[1] && n.lon < BOX[3])) continue;
-    const p = [n.lat * KY, n.lon * KX], names = [...new Set(all.filter(w => w.n && off(p, w) < 25).map(w => w.n))];
+    const p = [n.lat * KY, n.lon * KX], names = [...new Set((inBox(n.lat, n.lon) ? all : outer).filter(w => w.n && off(p, w) < 25).map(w => w.n))];
     if (!names.length || listed.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 100)) continue;
     listed.push(p); out.push([n.lat.toFixed(5), n.lon.toFixed(5), 'C', 'Camera tốc độ trên ' + names[0], names.join('|'), ''].join('\t'));
   }
