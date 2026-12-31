@@ -20,6 +20,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   mkdirSync(out, { recursive: true });
   for (const f of files) copyFileSync(join(data, f), join(out, f));
   writeFileSync(join(out, 'danh-sach.txt'), text);
+  // Máy bị khoá mã kích hoạt: dòng đầu "1", mỗi dòng một mã máy (công cụ cap-ma tạo). Sai định dạng thì dừng, đừng lỡ mở khoá cho ai.
+  const lock = existsSync('may-bi-khoa.txt') ? readFileSync('may-bi-khoa.txt', 'utf8').replace(/\r/g, '').trim() : '1';
+  if (!/^1(\n[A-Z2-7]{16})*$/.test(lock)) throw new Error('may-bi-khoa.txt không đúng định dạng');
+  writeFileSync(join(out, 'may-bi-khoa.txt'), lock + '\n');
   if (!existsSync(join(out, 'index.html'))) writeFileSync(join(out, 'index.html'), '<!doctype html><meta charset="utf-8"><title>Dữ liệu cảnh báo tốc độ</title><p>Dữ liệu đường © những người đóng góp <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, giấy phép ODbL.</p>\n');
   console.log(`${files.length} tệp, ${ways} đoạn, ${cams} camera → ${out}`);
   // Bản cài mới, nếu có trong kho: chỉ đăng khi tệp APK đúng với ban-moi.txt. Thiếu hoặc lệch thì vẫn đăng dữ liệu.
