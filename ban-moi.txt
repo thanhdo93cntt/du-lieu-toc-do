@@ -1,5 +1,13 @@
-1	18	0.18	15814690	d4493af695e933d46efe5788259da08fc8e4f122c20b5479a124de3c46f39eeb
-- Báo khi có bản app mới.
-- Thêm bản đồ trục Hà Nội - Lào Cai: cao tốc, QL2, QL70, Yên Bái, Sa Pa.
-- Thêm camera ở Hải Phòng, Thái Bình, Hải Dương, Phố Nối, Phủ Lý, Việt Trì, Yên Bái và cao tốc Nội Bài - Lào Cai.
-- Cao tốc Nội Bài - Yên Bái: giới hạn 100 thay cho 120.
+1	33	0.33	15982762	bc67a4ece34abd58c8723de44bd2342c9cbe80a12c0cb642b8facd3cfa4f65a7
+- Đánh dấu "App báo sai", chọn không có camera: app thôi báo camera đó ở đúng chiều bạn đi.
+- Đánh dấu "App báo sai" giờ lưu cả chỗ tắc app vừa báo, để tìm đúng nguyên nhân báo nhầm.
+- Báo tắc ghi rõ còn bao xa tới chỗ tắc và chỗ tắc dài bao nhiêu; bớt báo nhầm ở đường song hành sát cao tốc.
+- App cần mã kích hoạt riêng cho từng máy. Lần đầu mở, gửi mã máy cho người cấp mã rồi dán mã nhận được.
+- Đỡ tốn pin: màn hình được tự tắt khi xe đứng yên 5 phút, bớt vẽ lại thông báo, bớt bật GPS khi bạn chỉ đi bộ.
+- Bản tự sao lưu giữ tuyến đường 30 ngày, trong máy vẫn giữ 7 ngày.
+- Tự sao lưu mỗi ngày vào một tệp trên Google Drive.
+- Tìm xe của tôi có địa chỉ cụ thể của chỗ đỗ.
+- Màn hình khóa hiện hình biển tốc độ tối đa và tốc độ tối thiểu ở đường có quy định.
+- Hỏi lại quyền thông báo nếu còn thiếu; mục kiểm tra thông báo màn hình khóa trong Cài đặt.
+- Màn hình khóa hiện tốc độ, giới hạn, tên đường và camera sắp tới khi đang lái.
+- Nhớ chỗ đỗ xe khi quên bật app: bật trong Cài đặt.
