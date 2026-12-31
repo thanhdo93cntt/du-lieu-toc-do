@@ -2,6 +2,7 @@ name: Cập nhật dữ liệu
 on:
   schedule: [{ cron: '0 19 1,15 * *' }]
   workflow_dispatch:
+  push: { branches: [main] }
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages }
 jobs:
