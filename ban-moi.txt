@@ -1,4 +1,7 @@
-1	33	0.33	15982762	bc67a4ece34abd58c8723de44bd2342c9cbe80a12c0cb642b8facd3cfa4f65a7
+1	35	0.35	15986857	3da8e9eee75a678b6e70b54b29353cebe9fe2a908a8e8a0d0e06d94924ef2afc
+- Các điểm đã ghi: bấm Giữ lại là điểm được đưa vào bản đồ trên máy và bỏ khỏi danh sách.
+- Tổng kết tuần trong Tuyến đường đã đi: số km, thời gian, số lần vượt tốc độ, so với tuần trước.
+- Lưu một ngày hoặc tất cả các ngày ra tệp cho Google Earth (KML) hoặc app bản đồ khác (GPX).
 - Đánh dấu "App báo sai", chọn không có camera: app thôi báo camera đó ở đúng chiều bạn đi.
 - Đánh dấu "App báo sai" giờ lưu cả chỗ tắc app vừa báo, để tìm đúng nguyên nhân báo nhầm.
 - Báo tắc ghi rõ còn bao xa tới chỗ tắc và chỗ tắc dài bao nhiêu; bớt báo nhầm ở đường song hành sát cao tốc.
