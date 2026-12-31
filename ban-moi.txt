@@ -1,4 +1,6 @@
-1	35	0.35	15986857	3da8e9eee75a678b6e70b54b29353cebe9fe2a908a8e8a0d0e06d94924ef2afc
+1	36	0.36	15995048	79068001897b31bd6930f48d9c65a9ba4388eb89d509f9f4a70f86c8996928d7
+- App tự tải và tự cài bản mới khi bạn không lái xe (cần cho phép một lần).
+- Tự cập nhật dữ liệu ngay khi có mạng, kể cả 4G. Muốn chỉ dùng Wi-Fi thì đổi trong Cài đặt.
 - Các điểm đã ghi: bấm Giữ lại là điểm được đưa vào bản đồ trên máy và bỏ khỏi danh sách.
 - Tổng kết tuần trong Tuyến đường đã đi: số km, thời gian, số lần vượt tốc độ, so với tuần trước.
 - Lưu một ngày hoặc tất cả các ngày ra tệp cho Google Earth (KML) hoặc app bản đồ khác (GPX).
